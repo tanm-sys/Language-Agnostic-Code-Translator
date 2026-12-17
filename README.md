@@ -1,3 +1,9 @@
+![Code Translator · A language-agnostic code translation prototype](./docs/assets/readme-masthead.svg)
+
+A project that parses source code and translates supported constructs between languages.
+
+---
+
 
 # Language-Agnostic Code Translator
 
